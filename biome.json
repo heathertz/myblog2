@@ -48,6 +48,12 @@
 	},
 	"overrides": [
 		{
+			"includes": ["**/*.md"],
+			"formatter": {
+				"enabled": false
+			}
+		},
+		{
 			"includes": ["**/*.svelte", "**/*.astro", "**/*.vue"],
 			"linter": {
 				"rules": {
