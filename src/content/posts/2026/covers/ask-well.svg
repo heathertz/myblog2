@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><title>别做问题的转发器 封面图</title>
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef3f8"/><stop offset="1" stop-color="#d7e5ef"/></linearGradient></defs>
 <rect width="1200" height="630" fill="url(#g)"/>
 <g><rect x="150" y="150" width="330" height="220" rx="36" fill="#ffffff"/><path d="M230 370 l-10 70 l90-70 Z" fill="#ffffff"/>
